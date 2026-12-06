@@ -32,7 +32,7 @@ importers:
     devDependencies:
       '@mininglamp-oss/octo-runtime':
         specifier: ^1.1.14
-        version: 1.1.14
+        version: 1.1.16
       '@types/node':
         specifier: ^24.0.0
         version: 24.19.2
@@ -111,8 +111,8 @@ packages:
     bundledDependencies:
       - '@mininglamp-oss/octo-runtime-protocol'
 
-  '@mininglamp-oss/octo-runtime@1.1.14':
-    resolution: {integrity: sha512-y4giUoopcBIm8Gplk3gGY3/Kfu/KDoIQOauVo5M6SmuAyXJ63t+2Q3yHrRul7d+jo4v2mjmARCNHVDK1sfd/og==}
+  '@mininglamp-oss/octo-runtime@1.1.16':
+    resolution: {integrity: sha512-uqxfiJ4GoDC0jgjkCvPQO9n9KcGu3yjQlsdJwNlfcjtXwRa4Ra5SHpuQnTYKkzKH0HtDi8grvTCsQDjVfeEQ1g==}
     engines: {node: ^24.0.0 || ^26.0.0}
     hasBin: true
     bundledDependencies:
@@ -144,6 +144,7 @@ packages:
       - iconv-lite
       - safer-buffer
       - '@mininglamp-oss/octo-runtime-host-sdk'
+      - '@mininglamp-oss/octo-runtime-adapter-trae-cli'
       - '@mininglamp-oss/octo-runtime-cli'
       - json5
 
@@ -436,7 +437,7 @@ snapshots:
 
   '@mininglamp-oss/octo-runtime-client@1.1.14': {}
 
-  '@mininglamp-oss/octo-runtime@1.1.14': {}
+  '@mininglamp-oss/octo-runtime@1.1.16': {}
 
   '@types/debug@4.1.13':
     dependencies:
